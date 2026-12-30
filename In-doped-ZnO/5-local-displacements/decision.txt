@@ -1,0 +1,12 @@
+Decision = Retain D
+Reason = B recovers 24.97% and O 30 is at 10.08 times the force limit
+
+A = starting structure, B = test structure with 5 atoms moved, D = reference with all 32 atoms refined
+Energy gain A to D     35.013571 meV per cell
+Energy gain A to B     8.743971 meV per cell
+Recovery               24.97%   limit at least 90%   margin -65.03 points
+B above D              26.269600 meV per cell   limit 3.501357
+Largest force in B     0.01008323 Ry/bohr on atom 30   limit 0.001   ratio 10.08
+Atoms above the limit  30 of 32
+Largest change A to B  0.00803563 Ry/bohr on atom 25/27/29
+Scope                  refined shifts of 5 atoms, fixed cell, one In in 32 atoms, 3x3x2 grid

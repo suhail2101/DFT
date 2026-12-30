@@ -1,0 +1,12 @@
+k4.out:     number of k points=     8
+k4.out:!    total energy              =   -1006.56685312 Ry
+k4.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.39
+k6.out:     number of k points=    21
+k6.out:!    total energy              =   -1006.56877794 Ry
+k6.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       47.99
+k8.out:     number of k points=    40
+k8.out:!    total energy              =   -1006.56892101 Ry
+k8.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.10
+k10.out:     number of k points=    70
+k10.out:!    total energy              =   -1006.56893990 Ry
+k10.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.04

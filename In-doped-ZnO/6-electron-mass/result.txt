@@ -1,0 +1,9 @@
+kF 0.4415  zone edge along c 0.3121  folded points 0.2042 0.1642
+pure.out levels 8.9914 9.0514 10.6338 10.8341 10.6486 10.8438
+pure.out mass: bottom 0.145  across c 0.613  along c 0.629
+extra.out levels 8.9245 8.9889 10.5875 10.7878 10.6015 10.7965
+extra.out mass: bottom 0.135  across c 0.613  along c 0.63
+indium.out levels 9.002 9.0743 10.6074 10.7861 10.7108 10.8889
+indium.out mass: bottom 0.12  across c 0.687  along c 0.69
+reflects beyond 1063  with the common mass 0.28: 679
+Cause: band filling, then the indium atoms. Valid for 6.25% indium, one arrangement, PBE.

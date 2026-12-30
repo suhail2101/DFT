@@ -1,0 +1,4 @@
+case,structure,E_Ry,gain_meV_cell,peak_Ry_bohr,peak_IDs,local_peak,local_IDs,outer_peak,outer_IDs,recovery_pct,recovery_margin_pp,force_headroom_Ry_bohr,above_D_meV_cell,allowed_above_D_meV_cell
+A,starting structure,-7735.78493326,0.000000,0.01115232,25/27/29,0.01115232,25/27/29,0.00911442,30,,,,,
+B,test structure,-7735.78557593,8.743971,0.01008323,30,0.00484390,32,0.01008323,30,24.9731,-65.0269,-0.00908323,26.269600,3.501357
+D,reference structure,-7735.78750671,35.013571,0.00047310,17,0.00016839,25/27/29,0.00047310,17,,,,,

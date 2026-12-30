@@ -1,0 +1,15 @@
+rho200.out:!    total energy              =   -1006.56889868 Ry
+rho200.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.31
+rho200.out:     PWSCF        :      4.45s CPU      4.76s WALL
+rho240.out:!    total energy              =   -1006.56875272 Ry
+rho240.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.08
+rho240.out:     PWSCF        :      4.63s CPU      5.16s WALL
+rho320.out:!    total energy              =   -1006.56877416 Ry
+rho320.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.00
+rho320.out:     PWSCF        :      4.81s CPU      5.21s WALL
+rho400.out:!    total energy              =   -1006.56877794 Ry
+rho400.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       47.99
+rho400.out:     PWSCF        :      5.27s CPU      6.01s WALL
+rho600.out:!    total energy              =   -1006.56878402 Ry
+rho600.out:          total   stress  (Ry/bohr**3)                   (kbar)     P=       48.09
+rho600.out:     PWSCF        :      6.23s CPU      6.73s WALL
